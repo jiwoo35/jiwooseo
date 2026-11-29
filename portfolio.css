@@ -99,7 +99,7 @@ section h2 {color:#a72f48}
   flex-shrink: 0; /* 글씨가 길어져도 사진 영역이 찌그러지지 않게 고정 */
   display: flex;
   flex-direction: column;
-  align-items: flex-start; /* View CV 버튼을 사진 가운데 맞추려면 center로 변경 */
+  align-items: flex-start; /* CV 버튼을 사진 가운데 맞추려면 center로 변경 */
   gap: 0.75rem;
 }
 
