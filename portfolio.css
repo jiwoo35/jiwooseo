@@ -37,9 +37,19 @@ h1,h2,h3,.brand {font-weight:650}
 section h2 {color:#a72f48}
 .toc a {background:#fff2f0;padding:.3rem .65rem;border-radius:.2rem;text-decoration:none}
 .toc a:hover,.video-strip a:hover {text-decoration:underline}
-.headshot-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem;margin:1.5rem 0}
-.headshot-card {max-width: 150px;}
-.headshot-card img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block;}
+.headshot-grid {
+  margin: 1rem 0;
+}
+.headshot-card {
+  width: fit-content;
+}
+.headshot-card img {
+  width: 110px;   /* 크기는 여기서 숫자로 조절 (예: 90px ~ 130px) */
+  height: 110px;  /* width와 같은 값으로 맞추기 */
+  object-fit: cover;
+  display: block;
+  border-radius: 8px; /* 원형 프로필을 원하면 50%로 변경 */
+}
 .project-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem;margin:1.5rem 0}
 .project-card {border:1px solid var(--rule);border-top:3px solid #fa8368;border-radius:.35rem;overflow:hidden;min-width:0}
 .project-card .copy {padding:1.25rem}
