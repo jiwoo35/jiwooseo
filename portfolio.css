@@ -88,3 +88,43 @@ section h2 {color:#a72f48}
 .award-year li+li {margin-top:.8rem}
 .award-year li span {display:block;color:var(--muted);font-size:.95rem}
 @media(max-width:720px){.education li{grid-template-columns:2.25rem minmax(0,1fr);gap:.3rem .75rem}.education li>span{grid-column:2;grid-row:1}.education li>div{grid-column:2;grid-row:2}.school-logo{grid-column:1;grid-row:2;width:2.1rem;height:2.1rem}.award-year{grid-template-columns:3rem 1fr}}
+.hero-profile {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+  margin-top: 1.25rem;
+}
+
+.hero-left {
+  flex-shrink: 0; /* 글씨가 길어져도 사진 영역이 찌그러지지 않게 고정 */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* View CV 버튼을 사진 가운데 맞추려면 center로 변경 */
+  gap: 0.75rem;
+}
+
+/* 사진 윗선과 오른쪽 글씨 윗선을 맞추기 위해 기존 여백 초기화 */
+.hero-left .headshot-grid,
+.hero-left .links {
+  margin: 0;
+  width: 100%; text-align: center; box-sizing: border-box;
+}
+.hero-left .button {
+width: 100%; text-align: center; box-sizing: border-box;
+}
+
+.hero-right {
+  flex: 1;
+  min-width: 0;
+}
+
+.hero-right .lede {
+  margin-top: 0;
+}
+
+/* 모바일 등 좁은 화면에서는 글씨가 너무 좁아지지 않게 다시 세로 배치 */
+@media (max-width: 600px) {
+  .hero-profile {
+    flex-direction: column;
+  }
+}
