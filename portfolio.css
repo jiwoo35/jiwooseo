@@ -53,7 +53,7 @@ section h2 {color:#a72f48}
 .project-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem;margin:1.5rem 0}
 .project-card {border:1px solid var(--rule);border-top:3px solid #fa8368;border-radius:.35rem;overflow:hidden;min-width:0}
 .project-card .copy {padding:1.25rem}
-.project-card img {display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:#fff7f5}
+.project-card img {display:block;width:100%;aspect-ratio:4/3;object-fit:contain;background:#fff7f5}
 .archive .project-card h3 {margin:0;font-size:1.45rem}
 .media-credit {color:var(--muted);font-size:.9rem}
 .video-strip {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:1rem;margin:1.5rem 0}
