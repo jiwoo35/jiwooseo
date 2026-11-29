@@ -128,3 +128,10 @@ width: 100%; text-align: center; box-sizing: border-box;
     flex-direction: column;
   }
 }
+.project-pi {
+  font-size: 1.05rem;      /* 현재 본문(body)과 동일한 크기 */
+  font-weight: 400;        /* h3의 굵기(650) 해제 */
+  letter-spacing: normal;  /* h3의 좁은 자간(-.025em) 해제 */
+  white-space: nowrap;     /* (PI: Qunfang Wu)가 중간에 끊기지 않게 유지 */
+}
+
