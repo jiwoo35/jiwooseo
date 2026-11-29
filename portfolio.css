@@ -135,3 +135,11 @@ width: 100%; text-align: center; box-sizing: border-box;
   white-space: nowrap;     /* (PI: Qunfang Wu)가 중간에 끊기지 않게 유지 */
 }
 
+#map iframe {
+  width: 100%;
+  max-width: 100%;
+  height: 480px;
+  border: 0;
+  display: block;
+  margin-top: 1.5rem;
+}
