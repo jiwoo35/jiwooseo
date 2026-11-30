@@ -41,8 +41,8 @@
         </div>
         <aside class="news" aria-labelledby="news-title"><h2 id="news-title">News</h2>
         <!-- NEWS: Copy one entire <li> entry below and paste it above the newest item.
-      Update datetime (YYYY-MM), the displayed month and year, and the news text.
-      For a linked item, update both the href URL and the visible link text. -->
+        Update datetime (YYYY-MM), the displayed month and year, and the news text.
+        For a linked item, update both the href URL and the visible link text. -->
           <ul>
             <li><time datetime="2026-09">Sep 2026-</time><span>I'm currently preparing for preliminary exams.</span></li>
             <li><time datetime="2026-08">Aug 2026</time><span>Presented my sole-authored <a href="https://doi.org/10.23106/dcmi.952650833">short paper</a> at DCMI in Seoul, 🇰🇷.</span></li>
@@ -68,7 +68,6 @@
         </div>
         <a href="research-projects.html">More Research Projects</a>
       </section>
-
       <section id="publications"><h2>Selected Work</h2>
         <ul class="work">
           <li><span class="meta">DCMI · 2026<br>Conference paper</span>
@@ -86,7 +85,6 @@
           </ul>
           <a href="publications-awards.html">More Publications</a>
       </section>
-      
       <section id="teaching">
         <h2>Teaching &amp; Experience</h2>
         <div class="grid">
@@ -133,15 +131,19 @@
       </section>
     </main>
     <footer id="contact">
-      <div><strong>Jiwoo Seo</strong><br><span class="meta">Tallahassee, Florida</span></div>
-      <div class="social-links"><a href="mailto:jiwooseo35@gmail.com" title="Email Jiwoo via Gmail" aria-label="Email Jiwoo via Gmail"><img src="icons/gmail.svg" alt="" width="23" height="23"></a><a href="https://scholar.google.com/citations?user=YqKQrJIAAAAJ" title="Google Scholar" aria-label="Google Scholar"><img src="icons/googlescholar.svg" alt="" width="23" height="23"></a><a href="https://orcid.org/0009-0002-0125-7759" title="ORCID" aria-label="ORCID"><img src="icons/orcid.svg" alt="" width="23" height="23"></a><a href="https://github.com/jiwoo35" title="GitHub" aria-label="GitHub"><img src="icons/github.svg" alt="" width="23" height="23"></a><a href="https://www.linkedin.com/in/jiwoo-seo-69398363" title="LinkedIn" aria-label="LinkedIn"><img src="icons/linkedin.svg" alt="" width="23" height="23"></a>
+      <div>
+        <strong>Jiwoo Seo</strong><br><span class="meta">Tallahassee, Florida</span></div>
+      <div class="social-links">
+        <a href="mailto:jiwooseo35@gmail.com" title="Email Jiwoo via Gmail" aria-label="Email Jiwoo via Gmail"><img src="icons/gmail.svg" alt="" width="23" height="23"></a>
+        <a href="https://scholar.google.com/citations?user=YqKQrJIAAAAJ" title="Google Scholar" aria-label="Google Scholar"><img src="icons/googlescholar.svg" alt="" width="23" height="23"></a>
+        <a href="https://orcid.org/0009-0002-0125-7759" title="ORCID" aria-label="ORCID"><img src="icons/orcid.svg" alt="" width="23" height="23"></a>
+        <a href="https://github.com/jiwoo35" title="GitHub" aria-label="GitHub"><img src="icons/github.svg" alt="" width="23" height="23"></a>
+        <a href="https://www.linkedin.com/in/jiwoo-seo-69398363" title="LinkedIn" aria-label="LinkedIn"><img src="icons/linkedin.svg" alt="" width="23" height="23"></a>
       </div>
     </footer>
-  </div>
     <script>
       const newsList = document.querySelector('.news ul');
       const firstThree = Array.from(newsList.children).slice(0, 3);
-
       function fitNewsList() {
         const height = firstThree.reduce(
           (sum, item) => sum + item.getBoundingClientRect().height,
@@ -149,7 +151,6 @@
         );
         newsList.style.maxHeight = `${height}px`;
       }
-
       fitNewsList();
       const observer = new ResizeObserver(fitNewsList);
       firstThree.forEach(item => observer.observe(item));

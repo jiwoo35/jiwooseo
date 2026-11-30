@@ -30,7 +30,47 @@ section:not(.hero) {border-top:1px solid var(--rule);padding:3.5rem 0}
 .work a {font:1.35rem/1.35 Inter,system-ui,sans-serif}
 footer {border-top:1px solid var(--rule);border-bottom:0;padding:2rem 0}
 .skip {position:absolute;left:-9999px}.skip:focus {left:1rem;background:white}
-@media(max-width:720px){.hero,.grid {grid-template-columns:1fr;gap:1.5rem}.hero{padding:2.6rem 0}figure{border-radius:.45rem;display:flex;align-items:center;gap:1.3rem}.glyph{font-size:3rem;margin:0;white-space:nowrap}figcaption{border:0;padding:0}.work li{grid-template-columns:1fr;gap:.3rem}nav{gap:.9rem}header{gap:.6rem}section:not(.hero){padding:2.4rem 0}}
+
+@media(max-width:720px) {
+  .hero,.grid {
+    grid-template-columns:1fr;gap:1.5rem
+  }
+  .hero{
+    padding:2.6rem 0
+  }
+  figure{
+    border-radius:.45rem;display:flex;align-items:center;gap:1.3rem
+  }
+  .glyph{
+    font-size:3rem;margin:0;white-space:nowrap
+  }
+  figcaption{
+    border:0;padding:0
+  }
+  .work li{
+    grid-template-columns:1fr;gap:.3rem
+  }
+  nav{
+    gap:.9rem
+  }
+  header{
+    gap:.6rem
+  }
+  section:not(.hero){
+    padding:2.4rem 0
+  }
+}
+@media (min-width: 601px) {
+  .hero-left {
+    align-self: stretch;
+  }
+  .hero-left .links {
+    margin-top: auto;
+  }
+  .hero-right > p:last-child {
+    margin-bottom: 0;
+  }
+}
 main.archive{max-width:55rem;margin:auto;padding:3rem 0}main.archive h1{font-size:clamp(3rem,7vw,5rem)}main.archive h2{font-size:2.2rem}main.archive h3{margin-top:2rem}.toc{display:flex;flex-wrap:wrap;gap:.4rem 1rem;margin:2rem 0}.archive section{padding:2rem 0}.archive p{max-width:72ch}nav [aria-current]{text-decoration:underline;text-underline-offset:.35em}
 h1,h2,h3,.brand {font-weight:650}
 .button {background:var(--accent)}
