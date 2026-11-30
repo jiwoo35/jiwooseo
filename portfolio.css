@@ -198,3 +198,11 @@ width: 100%; text-align: center; box-sizing: border-box;
     margin-bottom: 0;
   }
 }
+#teaching .grid > article {
+  display: flex;
+  flex-direction: column;
+}
+#teaching .grid > article > a {
+  margin-top: auto;
+  align-self: flex-start;
+}
