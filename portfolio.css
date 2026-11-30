@@ -89,6 +89,10 @@ section h2 {color:#a72f48}
 .education p {margin:.35rem 0 0}
 @media(max-width:520px){.education li{grid-template-columns:1fr;gap:.25rem}}
 
+.ontology-title {
+  text-wrap: balance;
+}
+
 .education li {grid-template-columns:7rem 3rem minmax(0,1fr);align-items:start}
 .school-logo {display:block;align-self:start;justify-self:center;width:2.6rem;height:2.6rem;object-fit:contain}
 .award-year {display:grid;grid-template-columns:5.5rem minmax(0,1fr);gap:1rem;border-top:1px solid var(--rule);padding:1.25rem 0}
