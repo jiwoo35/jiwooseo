@@ -60,17 +60,6 @@ footer {border-top:1px solid var(--rule);border-bottom:0;padding:2rem 0}
     padding:2.4rem 0
   }
 }
-@media (min-width: 601px) {
-  .hero-left {
-    align-self: stretch;
-  }
-  .hero-left .links {
-    margin-top: auto;
-  }
-  .hero-right > p:last-child {
-    margin-bottom: 0;
-  }
-}
 main.archive{max-width:55rem;margin:auto;padding:3rem 0}main.archive h1{font-size:clamp(3rem,7vw,5rem)}main.archive h2{font-size:2.2rem}main.archive h3{margin-top:2rem}.toc{display:flex;flex-wrap:wrap;gap:.4rem 1rem;margin:2rem 0}.archive section{padding:2rem 0}.archive p{max-width:72ch}nav [aria-current]{text-decoration:underline;text-underline-offset:.35em}
 h1,h2,h3,.brand {font-weight:650}
 .button {background:var(--accent)}
@@ -172,8 +161,9 @@ width: 100%; text-align: center; box-sizing: border-box;
   min-width: 0;
 }
 
-.hero-right .lede {
+.hero-right .name-note {
   margin-top: 0;
+  line-height: 1.1;
 }
 
 /* 모바일 등 좁은 화면에서는 글씨가 너무 좁아지지 않게 다시 세로 배치 */
@@ -196,4 +186,15 @@ width: 100%; text-align: center; box-sizing: border-box;
   border: 0;
   display: block;
   margin-top: 1.5rem;
+}
+@media (min-width: 601px) {
+  .hero-left {
+    align-self: stretch;
+  }
+  .hero-left .links {
+    margin-top: auto;
+  }
+  .hero-right > p:last-child {
+    margin-bottom: 0;
+  }
 }
