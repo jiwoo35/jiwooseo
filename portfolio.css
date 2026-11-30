@@ -78,7 +78,11 @@ section h2 {color:#a72f48}
 .news {border-top:3px solid #ef715e;background:#fff6f5;padding:1.5rem}
 .news h2 {font-size:1.7rem}
 .news ul,.education {list-style:none;padding:0}
-.news ul {margin:.7rem 0 0}
+.news ul {
+  margin: .7rem 0 0;
+  overflow-y: auto;
+  scrollbar-gutter: stable;
+}
 .news li,.education li {display:grid;grid-template-columns:5.5rem 1fr;gap:1rem;padding:1rem 0;border-top:1px solid var(--rule)}
 .news time,.education li>span,.education p {color:var(--muted);font-size:.92rem}
 .education li {grid-template-columns:8rem 1fr}
