@@ -85,7 +85,7 @@ section h2 {color:#a72f48}
 }
 .headshot-card img {
   width: 130px;   /* 크기는 여기서 숫자로 조절 (예: 90px ~ 130px) */
-  height: 150px;  /* width와 같은 값으로 맞추기 */
+  height: 130px;  /* width와 같은 값으로 맞추기 */
   object-fit: cover;
   display: block;
   border-radius: 8px; /* 원형 프로필을 원하면 50%로 변경 */
